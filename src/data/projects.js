@@ -878,7 +878,7 @@ const projects = [
     "title": "Phoenix",
     "subtitle": "Local Voice Assistant for Linux",
     "slug": "ai-linux-assistant",
-    "videoId": "2Qq7Jslxo6Y",
+    "videoId": "m1Z2-CDW6Pc",
     "date": "2026-02",
     "featured": true,
     "tags": [

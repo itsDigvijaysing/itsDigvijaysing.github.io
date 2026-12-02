@@ -54,7 +54,7 @@ public/                    # copied verbatim to dist root
 **All 9 visible projects** have a **bespoke detail page**; the 4 `hidden:true` ones keep the generic layout. `index.js` maps slug → component and `ProjectDetail.jsx` branches on that lookup, so **anything absent falls back to generic Overview/Highlights**. Each page is ~200 lines of hand-built JSX whose motif comes from the project itself (hex stat radar, CPU/GPU pipeline, citation card, 3D card stack, channel hub, agent loop ring, class-imbalance bar, role fork, emotion wheel) plus four numbered sections.
 
 - The first 5 (`lightspeak-ai`, `indian-law-ai-portal`, `stat-up`, `gnome-stage-manager`, `ai-linux-assistant`) were **ported from MagiTech**. The other 4 (`web-agents`, `pirvision-classifier`, `messmenu-app`, `emotion-recognition`) were **written from their GitHub repos** - every figure is sourced, never invented to fill a layout.
-- **Phoenix (`ai-linux-assistant`) rewritten 25 Nov 2026** for v3 (one GTK4 app; rules, then a 0.8B router on the Intel iGPU, then the 4B on NVIDIA) from the repo's README, SECURITY.md, ARCHITECTURE.md and bench/README.md. Figures (74.1 %, 2.3 %, 90.1 %, 502 ms, 771 requests, 30 tools) are from `origin/main`; the rules stage was then only in local, unpushed commits. The demo video (`2Qq7Jslxo6Y`) still shows v2.
+- **Phoenix (`ai-linux-assistant`) rewritten 25 Nov 2026** for v3 (one GTK4 app; rules, then a 0.8B router on the Intel iGPU, then the 4B on NVIDIA) from the repo's README, SECURITY.md, ARCHITECTURE.md and bench/README.md. Figures (74.1 %, 2.3 %, 90.1 %, 502 ms, 771 requests, 30 tools) are from `origin/main`; the rules stage was then only in local, unpushed commits. Demo video: `m1Z2-CDW6Pc` ("Phoenix: Offline AI Linux Assistant V3", set 2 Dec 2026; the old `2Qq7Jslxo6Y` showed v2).
 - **LightSpeak uses no LangChain or LangGraph** (its repo: vanilla Django; the only LangChain file is dead legacy code, not in the Dockerfile). Its tech stack says "Hybrid RAG" instead; don't add the frameworks or the resume's "18 % relevance" (no source found) to its page.
 - **Showcase layout:** cover → description → facts strip → video banner (only if `videoId`) → review → Workflow as section 05. **No** Overview/Highlights (the review carries them) and **no** Tech Stack block - the facts strip names the top 3 techs instead. Generic layout is unchanged.
 - **`videoId`** in `projects.js` drives a click-to-play banner (`ProjectVideo.jsx`); nothing loads from YouTube until clicked. Without it the banner and its lead-in gap are skipped entirely (`.project-showcase--novideo`).
@@ -154,6 +154,6 @@ Vite only bundles `src/ + public/ + index.html`, so leftover files never ship to
 |----------|-----------|
 | Live site | https://itsdigvijaysing.github.io/ |
 | MagiTech (design reference) | https://magitech.in/ · repo `~/Documents/Projects/MagiTech-Site/` |
-| Latest resume PDF | `~/Downloads/Curr.pdf` (25 Nov 2026, copied byte-for-byte to `public/assets/resume/Digvijaysing_RESUME.pdf`) |
+| Latest resume PDF | `~/Downloads/MAIN_RESUME.pdf` (2 Dec 2026, copied byte-for-byte to `public/assets/resume/Digvijaysing_RESUME.pdf`) |
 | LinkedIn / GitHub / Medium | in/digvijaysing · github.com/itsDigvijaysing · digvijaysing.medium.com |
 | LightSpeak AI (featured) | https://lightspeak.ai/ |
